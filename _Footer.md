@@ -1,1 +1,1 @@
-[Quellcode](https://github.com/Mcgee1704/DADFLIX) · [MIT](https://github.com/Mcgee1704/DADFLIX/blob/main/LICENSE) · [Demo und Intros](https://github.com/Mcgee1704/DADFLIX/releases/tag/v0.1.0) · [Messdaten](https://github.com/Mcgee1704/DADFLIX/blob/main/docs/measurements.csv)
+[Source code](https://github.com/Mcgee1704/DADFLIX) · [MIT](https://github.com/Mcgee1704/DADFLIX/blob/main/LICENSE) · [Demo and intros](https://github.com/Mcgee1704/DADFLIX/releases/tag/v0.2.0) · [Measurements](https://github.com/Mcgee1704/DADFLIX/blob/main/docs/measurements.csv)
